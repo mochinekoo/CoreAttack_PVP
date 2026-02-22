@@ -35,6 +35,7 @@ public final class Main extends JavaPlugin {
         plm.registerEvents(new PlayerDamageListener(), this);
         plm.registerEvents(new PlayerItemDropListener(), this);
         plm.registerEvents(new PlayerInventoryClickListener(), this);
+        plm.registerEvents(new PlayerRespawnListener(), this);
 
         //kit
         plm.registerEvents(new BuilderListener(), this);
