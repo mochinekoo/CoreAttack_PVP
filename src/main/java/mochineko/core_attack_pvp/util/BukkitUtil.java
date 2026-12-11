@@ -31,20 +31,6 @@ public class BukkitUtil {
             //例：[Builder] mochi__neko
             player.setPlayerListName(ChatColor.GRAY + "[" + kit.getName() + "]" + ChatColor.RESET + team.getColor() + player.getName());
         }
-
-
-        new BukkitRunnable() {
-            int time = 0;
-            @Override
-            public void run() {
-                if (time <= 0) {
-                    //終了したときの処理
-                }
-                else {
-                    time--;
-                }
-            }
-        }.runTaskTimer(Main.getPlugin(Main.class), 0L, 20L);
     }
 
     /**

@@ -5,10 +5,12 @@ import mochineko.core_attack_pvp.listener.*;
 import mochineko.core_attack_pvp.listener.kit.BuilderListener;
 import mochineko.core_attack_pvp.manager.GameManager;
 import mochineko.core_attack_pvp.manager.ScoreboardManager;
+import mochineko.core_attack_pvp.util.BukkitUtil;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.PluginManager;
 import org.bukkit.plugin.java.JavaPlugin;
+import org.bukkit.scheduler.BukkitTask;
 
 public final class Main extends JavaPlugin {
 
@@ -53,5 +55,9 @@ public final class Main extends JavaPlugin {
     @Override
     public void onDisable() {
         // Plugin shutdown logic
+        for (Player player : Bukkit.getOnlinePlayers()) {
+            BukkitUtil.resetListName(player);
+        }
+
     }
 }
