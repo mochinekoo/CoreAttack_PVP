@@ -23,6 +23,8 @@ public final class Main extends JavaPlugin {
             ScoreboardManager.getInstance(player.getUniqueId()).setScoreboard();
         }
 
+        getPlu
+
         // Plugin startup logic
         PluginManager plm = getServer().getPluginManager();
         plm.registerEvents(new BlockBreakListener(), this);

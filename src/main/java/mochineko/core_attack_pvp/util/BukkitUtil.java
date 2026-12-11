@@ -6,6 +6,7 @@ import mochineko.core_attack_pvp.manager.TeamManager;
 import mochineko.core_attack_pvp.status.GameTeam;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
+import org.bukkit.scheduler.BukkitRunnable;
 
 public class BukkitUtil {
 
@@ -29,6 +30,20 @@ public class BukkitUtil {
             //例：[Builder] mochi__neko
             player.setPlayerListName(ChatColor.GRAY + "[" + kit.getName() + "]" + ChatColor.RESET + team.getColor() + player.getName());
         }
+
+
+        new BukkitRunnable() {
+            int time = 0;
+            @Override
+            public void run() {
+                if (time <= 0) {
+                    //終了したときの処理
+                }
+                else {
+                    time--;
+                }
+            }
+        }.runTaskTimer(plugin, 0L, 20L);
     }
 
     /**
