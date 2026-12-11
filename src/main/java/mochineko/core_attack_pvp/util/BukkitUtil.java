@@ -1,5 +1,6 @@
 package mochineko.core_attack_pvp.util;
 
+import mochineko.core_attack_pvp.Main;
 import mochineko.core_attack_pvp.library.KitBase;
 import mochineko.core_attack_pvp.manager.KitManager;
 import mochineko.core_attack_pvp.manager.TeamManager;
@@ -43,7 +44,7 @@ public class BukkitUtil {
                     time--;
                 }
             }
-        }.runTaskTimer(plugin, 0L, 20L);
+        }.runTaskTimer(Main.getPlugin(Main.class), 0L, 20L);
     }
 
     /**
