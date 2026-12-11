@@ -1,9 +1,6 @@
 package mochineko.core_attack_pvp;
 
-import mochineko.core_attack_pvp.command.GameSettingCommand;
-import mochineko.core_attack_pvp.command.GameStartCommand;
-import mochineko.core_attack_pvp.command.KitCommand;
-import mochineko.core_attack_pvp.command.TeamCommand;
+import mochineko.core_attack_pvp.command.*;
 import mochineko.core_attack_pvp.listener.*;
 import mochineko.core_attack_pvp.listener.kit.BuilderListener;
 import mochineko.core_attack_pvp.manager.GameManager;
@@ -45,6 +42,7 @@ public final class Main extends JavaPlugin {
         getCommand("admin").setExecutor(new TeamCommand());
         getCommand("kit").setExecutor(new KitCommand());
         getCommand("set_gametime").setExecutor(new GameSettingCommand());
+        getCommand("suicide").setExecutor(new SuicideCommand());
 
         //tab
         getCommand("game_team").setTabCompleter(new TeamCommand());

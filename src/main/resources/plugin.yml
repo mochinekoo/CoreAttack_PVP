@@ -6,16 +6,19 @@ api-version: '1.20'
 commands:
   game_start:
     description: "ゲームを開始するコマンド"
-    permission: game_start
+    permission: mochineko.core_attack.game_start
   game_team:
     description: "チームに関するコマンド"
-    permission: game_team
+    permission: mochineko.core_attack.game_team
   admin:
     description: "運営モードになるコマンド"
-    permission: admin
+    permission: mochineko.core_attack.admin
   kit:
     description: "キットに関するコマンド"
-    permission: kit
+    permission: mochineko.core_attack.kit
   set_gametime:
     description: "ゲームの時間に関するコマンド"
-    permission: set_gametime
+    permission: mochineko.core_attack.set_gametime
+  suicide:
+    description: "自分をキルするコマンド"
+    permission: mochineko.core_attack.suicide
